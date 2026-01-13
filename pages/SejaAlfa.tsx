@@ -1,7 +1,21 @@
 
 import React from 'react';
+import { useLanguage } from '../LanguageContext';
+import { UI_TRANSLATIONS } from '../translations';
 
 const SejaAlfa: React.FC = () => {
+  const { language } = useLanguage();
+  const t = UI_TRANSLATIONS[language].shop;
+
+  const renderTitle = (text: string) => {
+    const parts = text.split(/\{gold\}|\{\/gold\}/);
+    return (
+      <>
+        {parts[0]}<span className="gold-text">{parts[1]}</span>{parts[2]}
+      </>
+    );
+  };
+
   return (
     <div className="min-h-screen bg-black pt-32 pb-20 px-6">
       <div className="max-w-7xl mx-auto">
@@ -23,19 +37,14 @@ const SejaAlfa: React.FC = () => {
 
           <div className="w-full md:w-1/2">
             <h1 className="text-5xl md:text-7xl font-black mb-8 leading-tight tracking-tighter">
-              SEJA <span className="gold-text">ALFA</span>: PODER E PRESENÇA.
+              {renderTitle(t.title)}
             </h1>
             <p className="text-xl text-gray-400 mb-10 leading-relaxed">
-              O guia definitivo para o homem que cansou de ser comum. Descubra os fundamentos reais de mentalidade, sedução natural e comunicação confiante.
+              {t.sub}
             </p>
             
             <div className="space-y-6 mb-12">
-              {[
-                'Mentalidade de Abundância e Foco',
-                'Sedução Natural sem Jogos',
-                'Linguagem Corporal de Alto Valor',
-                'Comunicação Magnética'
-              ].map((item, i) => (
+              {t.points.map((item: string, i: number) => (
                 <div key={i} className="flex items-center gap-4">
                   <div className="flex-shrink-0 w-6 h-6 rounded-full gold-bg flex items-center justify-center">
                     <svg className="w-4 h-4 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -54,8 +63,8 @@ const SejaAlfa: React.FC = () => {
                 rel="noopener noreferrer"
                 className="flex flex-col items-center justify-center p-6 bg-white text-black rounded-2xl hover:bg-gray-200 transition-all font-bold text-center group"
               >
-                <span className="text-sm uppercase tracking-widest opacity-60 mb-1">Versão Português</span>
-                <span className="text-lg mb-2">Comprar eBook</span>
+                <span className="text-sm uppercase tracking-widest opacity-60 mb-1">{t.buyPt}</span>
+                <span className="text-lg mb-2">{t.buyBtn}</span>
                 <span className="text-2xl font-black">€10,00</span>
                 <div className="mt-4 opacity-0 group-hover:opacity-100 transition-opacity">
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -70,8 +79,8 @@ const SejaAlfa: React.FC = () => {
                 rel="noopener noreferrer"
                 className="flex flex-col items-center justify-center p-6 glass text-white rounded-2xl hover:bg-white/10 transition-all font-bold text-center group border-amber-500/50"
               >
-                <span className="text-sm uppercase tracking-widest opacity-60 mb-1">English Version</span>
-                <span className="text-lg mb-2">Buy eBook</span>
+                <span className="text-sm uppercase tracking-widest opacity-60 mb-1">{t.buyEn}</span>
+                <span className="text-lg mb-2">{t.buyBtn}</span>
                 <span className="text-2xl font-black">€10.00</span>
                 <div className="mt-4 opacity-0 group-hover:opacity-100 transition-opacity">
                   <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -85,9 +94,9 @@ const SejaAlfa: React.FC = () => {
 
         {/* Philosophy Section */}
         <div className="text-center max-w-3xl mx-auto mb-32">
-          <h2 className="text-3xl font-black mb-8">POR QUE ESTE EBOOK?</h2>
+          <h2 className="text-3xl font-black mb-8">{t.whyTitle}</h2>
           <p className="text-gray-400 text-lg leading-relaxed">
-            Não vendemos fórmulas mágicas. Vendemos princípios. Este material foi desenhado para homens que buscam excelência real, não apenas atalhos sociais. O verdadeiro poder vem de dentro para fora.
+            {t.philosophy}
           </p>
         </div>
       </div>

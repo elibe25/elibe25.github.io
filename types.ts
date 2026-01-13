@@ -1,10 +1,13 @@
 
+export type Language = 'pt' | 'en' | 'fr' | 'es';
+
 export interface Lesson {
   id: string;
-  title: string;
-  category: string;
-  content: string;
   icon: string;
+  category: Record<Language, string>;
+  title: Record<Language, string>;
+  content: Record<Language, string>;
+  action: Record<Language, string>;
 }
 
 export interface ChatMessage {

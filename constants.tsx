@@ -1,62 +1,97 @@
 
-import React from 'react';
 import { Lesson } from './types';
 
 export const LESSONS: Lesson[] = [
   {
     id: '1',
-    title: 'Mentalidade Masculina',
-    category: 'Mindset',
     icon: '🧠',
-    content: 'A base de todo homem alfa é o controle emocional e a responsabilidade radical. Entenda que você é o único responsável pelos seus resultados. Pare de dar desculpas e comece a focar em soluções. O homem de alto valor não busca validação externa; ele valida a si mesmo através de seus atos e conquistas.'
+    category: { pt: 'Mindset', en: 'Mindset', es: 'Mentalidad', fr: 'Mentalité' },
+    title: { 
+      pt: 'Mentalidade Masculina', 
+      en: 'Masculine Mindset', 
+      es: 'Mentalidad Masculina', 
+      fr: 'Mentalité Masculine' 
+    },
+    content: {
+      pt: 'A base de todo homem alfa é o controle emocional e a responsabilidade radical. Entenda que você é o único responsável pelos seus resultados.',
+      en: 'The base of every alpha man is emotional control and radical responsibility. Understand that you are the sole person responsible for your results.',
+      es: 'La base de todo hombre alfa es el control emocional y la responsabilidad radical. Entiende que eres el único responsable de tus resultados.',
+      fr: 'La base de tout homme alpha est le contrôle émotionnel et la responsabilité radicale. Comprenez que vous êtes le seul responsable de vos résultats.'
+    },
+    action: {
+      pt: 'Hoje, identifique uma situação onde você costuma reagir emocionalmente e escolha a resposta mais racional.',
+      en: 'Today, identify a situation where you usually react emotionally and choose the most rational response.',
+      es: 'Hoy, identifica una situación en la que sueles reaccionar emocionalmente y elige la respuesta más racional.',
+      fr: 'Aujourd\'hui, identifiez une situation où vous réagissez habituellement émotionnellement et choisissez la réponse la plus rationnelle.'
+    }
   },
   {
     id: '2',
-    title: 'Confiança e Autoestima',
-    category: 'Interior',
     icon: '🔥',
-    content: 'Confiança não é saber que todos vão gostar de você, mas saber que você ficará bem mesmo se ninguém gostar. Construa sua autoestima através da competência. Aprenda novas habilidades, cuide do seu corpo e cumpra as promessas que você faz a si mesmo.'
+    category: { pt: 'Interior', en: 'Inner', es: 'Interior', fr: 'Intérieur' },
+    title: { 
+      pt: 'Confiança e Autoestima', 
+      en: 'Confidence & Self-Esteem', 
+      es: 'Confianza y Autoestima', 
+      fr: 'Confiance et Estime de Soi' 
+    },
+    content: {
+      pt: 'Confiança não é saber que todos vão gostar de você, mas saber que você ficará bem mesmo se ninguém gostar.',
+      en: 'Confidence is not knowing everyone will like you, but knowing you\'ll be fine even if no one does.',
+      es: 'La confianza no es saber que a todos les agradarás, sino saber que estarás bien incluso si a nadie le agradas.',
+      fr: 'La confiance n\'est pas de savoir que tout le monde vous aimera, mais de savoir que vous irez bien même si personne ne vous aime.'
+    },
+    action: {
+      pt: 'Cumpra uma promessa pequena que você fez a si mesmo hoje.',
+      en: 'Keep one small promise you made to yourself today.',
+      es: 'Cumple una pequeña promesa que te hayas hecho a ti mismo hoy.',
+      fr: 'Tenez une petite promesse que vous vous êtes faite aujourd\'hui.'
+    }
   },
   {
     id: '3',
-    title: 'Linguagem Corporal Dominante',
-    category: 'Presença',
     icon: '🕴️',
-    content: 'Ocupe espaço. Mantenha os ombros para trás, queixo paralelo ao chão e movimentos lentos e deliberados. O contato visual deve ser mantido, não desviado. Uma linguagem corporal aberta demonstra que você não se sente ameaçado pelo ambiente.'
-  },
-  {
-    id: '4',
-    title: 'Comunicação e Carisma',
-    category: 'Social',
-    icon: '🗣️',
-    content: 'Fale com intenção. Use pausas para criar tensão e dar peso às suas palavras. O carisma vem da presença total; quando estiver conversando com alguém, esteja realmente lá. Ouça mais do que fala e aprenda a fazer perguntas que extraiam emoções.'
-  },
-  {
-    id: '5',
-    title: 'Técnicas de Abordagem',
-    category: 'Sedução',
-    icon: '🎯',
-    content: 'A abordagem natural começa com a observação do contexto. Evite cantadas prontas. Seja direto em sua intenção, mas educado. O medo da rejeição é uma ilusão; cada "não" é apenas um degrau para o "sim" correto.'
-  },
-  {
-    id: '6',
-    title: 'Conversação com Mulheres',
-    category: 'Sedução',
-    icon: '💬',
-    content: 'Mulheres são seres emocionais. Não tente ganhar uma discussão lógica; busque criar uma conexão emocional. Use storytelling para compartilhar seus valores e ambições. Mantenha o mistério e não revele tudo sobre si mesmo de uma vez.'
-  },
-  {
-    id: '7',
-    title: 'Postura, Presença e Atitude',
-    category: 'Lifestyle',
-    icon: '👑',
-    content: 'Sua presença deve ser sentida antes mesmo de você abrir a boca. Isso vem do seu subcomunicado. Vista-se bem, cuide da sua higiene e tenha um propósito claro. Um homem sem propósito é um homem sem direção.'
+    category: { pt: 'Presença', en: 'Presence', es: 'Presencia', fr: 'Présence' },
+    title: { 
+      pt: 'Linguagem Corporal', 
+      en: 'Body Language', 
+      es: 'Lenguaje Corporal', 
+      fr: 'Langage Corporel' 
+    },
+    content: {
+      pt: 'Ocupe espaço. Mantenha os ombros para trás, queixo paralelo ao chão e movimentos lentos e deliberados.',
+      en: 'Take up space. Keep your shoulders back, chin parallel to the floor, and movements slow and deliberate.',
+      es: 'Ocupa espacio. Mantén los hombros hacia atrás, la barbilla paralela al suelo y los movimientos lentos y deliberados.',
+      fr: 'Occupez l\'espace. Gardez les épaules en arrière, le menton parallèle au sol et des mouvements lents et délibérés.'
+    },
+    action: {
+      pt: 'Ao entrar em uma sala hoje, mantenha a cabeça erguida e ocupe o centro do espaço.',
+      en: 'When entering a room today, keep your head up and occupy the center of the space.',
+      es: 'Al entrar en una habitación hoy, mantén la cabeza en alto y ocupa el centro del espacio.',
+      fr: 'En entrant dans une pièce aujourd\'hui, gardez la tête haute et occupez le centre de l\'espace.'
+    }
   },
   {
     id: '8',
-    title: 'Disciplina, Foco e Autocontrole',
-    category: 'Sucesso',
     icon: '⛓️',
-    content: 'A motivação é passageira, a disciplina é eterna. Faça o que precisa ser feito, especialmente quando não quiser fazer. O autocontrole sobre seus impulsos sexuais, alimentares e emocionais é o que separa os homens dos meninos.'
+    category: { pt: 'Sucesso', en: 'Success', es: 'Éxito', fr: 'Succès' },
+    title: { 
+      pt: 'Disciplina e Foco', 
+      en: 'Discipline & Focus', 
+      es: 'Disciplina y Enfoque', 
+      fr: 'Discipline et Focus' 
+    },
+    content: {
+      pt: 'A motivação é passageira, a disciplina é eterna. Faça o que precisa ser feito, especialmente quando não quiser fazer.',
+      en: 'Motivation is fleeting, discipline is eternal. Do what needs to be done, especially when you don\'t want to.',
+      es: 'La motivación es pasajera, la disciplina es eterna. Haz lo que hay que hacer, especialmente cuando no quieras.',
+      fr: 'La motivation est passagère, la discipline est éternelle. Faites ce qui doit être fait, surtout quand vous n\'en avez pas envie.'
+    },
+    action: {
+      pt: 'Conclua a tarefa mais difícil da sua lista logo pela manhã.',
+      en: 'Finish the hardest task on your list first thing in the morning.',
+      es: 'Termina la tarea más difícil de tu lista a primera hora de la mañana.',
+      fr: 'Terminez la tâche la plus difficile de votre liste dès le matin.'
+    }
   }
 ];
